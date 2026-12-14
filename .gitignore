@@ -1,0 +1,22 @@
+# build output and test frames
+engine/build/
+engine/out/
+*.png
+*.o
+
+# save files and game data (never commit the original game)
+*.dat
+*.grp
+*.smk
+*.SMK
+Assets/
+Movies/
+95instal/
+
+# reverse-engineering working files (binaries, Ghidra projects, decompiled output)
+decompile/bin/
+decompile/project*/
+decompile/output/
+_extracted/
+_images/
+_tools/
